@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0", maximum scale="5.0">
+    <title>BMI CALUCLATOR - BMI MIRROR</title>
+    <link rel="shortcut icon" href="" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div>
+            <h3>BMI CALCULATOR </h3> <br>
+            <input type="number" id="HEIGHT" placeholder="ENTER YOUR HEIGHT IN METRE">
+             <input type="number" id="weigth" placeholder="ENTER YOUR weigth IN kg">
+            <button onclick="calbmi()">calculate bmi</button>
+            <h3 id="result"></h3>
+            <SCript>
+                function calbmi(){
+                    let nh= Number(document.getElementById("HEIGHT").value);
+                    let nw= Number(document.getElementById("weigth").value);
+                    let calc = nw/(nh**2);
+                    document.getElementById("result").innerHTML=
+                    "YOUR BMI IS = " + calc
+                }
+            </SCript>
+        </div>
+    </main>
+</body>
+</html>
